@@ -1,0 +1,617 @@
+{
+  "name": "Iran",
+  "slug": "iran",
+  "iso2": "IR",
+  "accent": "#239F40",
+  "capital": "Tehran",
+  "officialName": "Islamic Republic of Iran",
+  "tagline": "Tehran cabinet counters for Salamat cards, shenasnameh, and schools",
+  "population": "≈92 million",
+  "departmentsOnline": 9,
+  "languages": [
+    "Persian",
+    "Azerbaijani",
+    "Kurdish",
+    "Arabic"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Salamat insurance and family-physician questions tied to the Ministry of Health and Medical Education",
+    "Shenasnameh and national-card steps routed through the Civil Registration Organization",
+    "Sanjesh and school-desk guidance that names the real examination and enrollment offices"
+  ],
+  "priorityServices": [
+    "health-medical-education",
+    "education",
+    "interior",
+    "economic-affairs-finance",
+    "cooperatives-labour-welfare",
+    "roads-urban-development"
+  ],
+  "nationalFocus": "Connecting Salamat insurance, civil registration, and school places to the ostan and shahrestan where the file actually sits.",
+  "geo": {
+    "levels": [
+      "Ostan",
+      "Shahrestan",
+      "Bakhsh"
+    ],
+    "regions": [
+      {
+        "name": "Tehran",
+        "districts": [
+          {
+            "name": "Shemiranat",
+            "areas": [
+              "Tajrish",
+              "Niavaran",
+              "Darband"
+            ]
+          },
+          {
+            "name": "Rey",
+            "areas": [
+              "Shah Abdol-Azim",
+              "Aminabad",
+              "Bagh-e Azari"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Isfahan",
+        "districts": [
+          {
+            "name": "Isfahan",
+            "areas": [
+              "Naghsh-e Jahan",
+              "Jolfa",
+              "Khaju"
+            ]
+          },
+          {
+            "name": "Kashan",
+            "areas": [
+              "Fin",
+              "Sultan Amir Ahmad",
+              "Bazaar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fars",
+        "districts": [
+          {
+            "name": "Shiraz",
+            "areas": [
+              "Zand",
+              "Eram",
+              "Afifiabad"
+            ]
+          },
+          {
+            "name": "Marvdasht",
+            "areas": [
+              "Persepolis",
+              "Naqsh-e Rostam",
+              "Istakhr"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Razavi Khorasan",
+        "districts": [
+          {
+            "name": "Mashhad",
+            "areas": [
+              "Samen",
+              "Ahmadabad",
+              "Tabarsi"
+            ]
+          },
+          {
+            "name": "Neyshabur",
+            "areas": [
+              "Attar",
+              "Kamal ol-Molk",
+              "Bazaar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khuzestan",
+        "districts": [
+          {
+            "name": "Ahvaz",
+            "areas": [
+              "Kianpars",
+              "Golestan",
+              "Zeytoon"
+            ]
+          },
+          {
+            "name": "Abadan",
+            "areas": [
+              "Bovar",
+              "Amir Kabir",
+              "Feyziyeh"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "East Azerbaijan",
+        "districts": [
+          {
+            "name": "Tabriz",
+            "areas": [
+              "Valiasr",
+              "Rasteh Kucheh",
+              "El-Goli"
+            ]
+          },
+          {
+            "name": "Maragheh",
+            "areas": [
+              "Bazaar",
+              "Observatory Hill",
+              "Chekan"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Unitary presidential Islamic republic. The president chairs the cabinet, while the Supreme Leader and, from 2026, an Interim Leadership Council sit above ordinary executive choices.",
+  "executive": "President Masoud Pezeshkian is head of government. Records retrieved 2 December 2026 also note an Interim Leadership Council after the 2026 war, and in September 2026 Pezeshkian said an unannounced six-person council was steering decisions. Abbas Araghchi is foreign minister in the current cabinet references.",
+  "repoDescription": "Iran citizen desk for the Ministry of Health and Medical Education, the Civil Registration Organization, and the Tehran cabinet counters that issue Salamat cards, school places, and tax files.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Government_of_Iran",
+    "https://en.wikipedia.org/wiki/Pezeshkian_government",
+    "https://president.ir/"
+  ],
+  "ministries": [
+    {
+      "slug": "health-medical-education",
+      "name": "Ministry of Health and Medical Education",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health and Medical Education runs public hospitals, the family-physician network, and the Iran Health Insurance Organization from Tehran and the provincial health networks.",
+      "services": [
+        {
+          "name": "Salamat insurance enrollment",
+          "description": "Households register with the Iran Health Insurance Organization so public hospitals apply the Salamat tariff Residents of Iran file this with Ministry of Health and Medical Education."
+        },
+        {
+          "name": "Family physician assignment",
+          "description": "Residents ask which family physician the university health network has assigned in their shahrestan Residents of Iran file this with Ministry of Health and Medical Education."
+        },
+        {
+          "name": "Vaccination booklet extract",
+          "description": "A district health center certifies the immunization booklet used for school entry or travel Residents of Iran file this with Ministry of Health and Medical Education."
+        }
+      ],
+      "commonIssues": [
+        "In Iran, which counter accepts Salamat insurance enrollment when the applicant lives outside the main city",
+        "A Family physician assignment file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Vaccination booklet extract after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Salamat insurance enrollment packet, matching the civil identity record.",
+        "Scan Family physician assignment supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Salamat insurance enrollment",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Households register with the Iran Health Insurance Organization so public hospitals apply the Salamat tariff Residents of Iran file this with Ministry of Health and Medical Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Salamat insurance enrollment form must match the identity document Iran already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Salamat insurance enrollment at Ministry of Health and Medical Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education registers pupils in state schools, distributes textbooks, and oversees the Literacy Movement Organization across the ostans.",
+      "services": [
+        {
+          "name": "State school place",
+          "description": "Parents request a place in a state school for the coming year through the district education office Residents of Iran file this with Ministry of Education."
+        },
+        {
+          "name": "Textbook distribution list",
+          "description": "Schools confirm which free textbooks the ministry will issue for each grade Residents of Iran file this with Ministry of Education."
+        },
+        {
+          "name": "Literacy Movement class",
+          "description": "Adults join a Literacy Movement class run under the education ministry in their bakhsh Residents of Iran file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Iran, which counter accepts State school place when the applicant lives outside the main city",
+        "A Textbook distribution list file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Literacy Movement class after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the State school place packet, matching the civil identity record.",
+        "Scan Textbook distribution list supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "State school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents request a place in a state school for the coming year through the district education office Residents of Iran file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the State school place form must match the identity document Iran already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge State school place at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The Ministry of Interior supervises governorates and the Civil Registration Organization, which keeps the shenasnameh and the national smart card that other desks demand.",
+      "services": [
+        {
+          "name": "Shenasnameh issue or replacement",
+          "description": "The Civil Registration Organization issues or replaces the birth booklet used as the base identity document Residents of Iran file this with Ministry of Interior."
+        },
+        {
+          "name": "National smart card",
+          "description": "Residents collect or renew the national smart card tied to the civil registry record Residents of Iran file this with Ministry of Interior."
+        },
+        {
+          "name": "Governorate residence confirmation",
+          "description": "A governorate office confirms local residence when another ministry asks for it Residents of Iran file this with Ministry of Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Iran, which counter accepts Shenasnameh issue or replacement when the applicant lives outside the main city",
+        "A National smart card file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Governorate residence confirmation after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Shenasnameh issue or replacement packet, matching the civil identity record.",
+        "Scan National smart card supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Shenasnameh issue or replacement",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "The Civil Registration Organization issues or replaces the birth booklet used as the base identity document Residents of Iran file this with Ministry of Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Shenasnameh issue or replacement form must match the identity document Iran already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Shenasnameh issue or replacement at Ministry of Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economic-affairs-finance",
+      "name": "Ministry of Economic Affairs and Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Economic Affairs and Finance oversees the Iranian National Tax Administration, customs, and the treasury functions that businesses and salaried residents file against.",
+      "services": [
+        {
+          "name": "National tax file",
+          "description": "The Iranian National Tax Administration opens or updates the tax file used for income declarations Residents of Iran file this with Ministry of Economic Affairs and Finance."
+        },
+        {
+          "name": "Salary tax certificate",
+          "description": "Employers and employees request the certificate that shows tax withheld on wages Residents of Iran file this with Ministry of Economic Affairs and Finance."
+        },
+        {
+          "name": "Customs clearance paper",
+          "description": "Importers collect the customs paperwork the finance ministry's customs arm requires at the border Residents of Iran file this with Ministry of Economic Affairs and Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Iran, which counter accepts National tax file when the applicant lives outside the main city",
+        "A Salary tax certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customs clearance paper after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the National tax file packet, matching the civil identity record.",
+        "Scan Salary tax certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "National tax file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "The Iranian National Tax Administration opens or updates the tax file used for income declarations Residents of Iran file this with Ministry of Economic Affairs and Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the National tax file form must match the identity document Iran already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge National tax file at Ministry of Economic Affairs and Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cooperatives-labour-welfare",
+      "name": "Ministry of Cooperatives, Labour, and Social Welfare",
+      "icon": "HandHeart",
+      "description": "This ministry supervises the Social Security Organization, unemployment support, and cooperative registration for workers and small workshops.",
+      "services": [
+        {
+          "name": "Social security pension file",
+          "description": "Insured workers open or check a pension file at the Social Security Organization Residents of Iran file this with Ministry of Cooperatives, Labour, and Social Welfare."
+        },
+        {
+          "name": "Unemployment support claim",
+          "description": "Laid-off workers file an unemployment claim through the labour and welfare network Residents of Iran file this with Ministry of Cooperatives, Labour, and Social Welfare."
+        },
+        {
+          "name": "Cooperative registration",
+          "description": "A group registers a cooperative so it can operate under the cooperatives law Residents of Iran file this with Ministry of Cooperatives, Labour, and Social Welfare."
+        }
+      ],
+      "commonIssues": [
+        "In Iran, which counter accepts Social security pension file when the applicant lives outside the main city",
+        "A Unemployment support claim file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Cooperative registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social security pension file packet, matching the civil identity record.",
+        "Scan Unemployment support claim supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social security pension file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Insured workers open or check a pension file at the Social Security Organization Residents of Iran file this with Ministry of Cooperatives, Labour, and Social Welfare."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social security pension file form must match the identity document Iran already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social security pension file at Ministry of Cooperatives, Labour, and Social Welfare and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "roads-urban-development",
+      "name": "Ministry of Roads and Urban Development",
+      "icon": "Car",
+      "description": "The ministry covers roads, the traffic police's partner agencies for vehicle numbering, driving licences, and urban housing schemes.",
+      "services": [
+        {
+          "name": "Driving licence issue",
+          "description": "Applicants sit the tests and collect a driving licence through the traffic and roads channel Residents of Iran file this with Ministry of Roads and Urban Development."
+        },
+        {
+          "name": "Vehicle numbering plate",
+          "description": "Owners register a vehicle and receive a numbering plate Residents of Iran file this with Ministry of Roads and Urban Development."
+        },
+        {
+          "name": "Mehr or national housing file",
+          "description": "Households check a state housing-scheme file held by the housing arm of the ministry Residents of Iran file this with Ministry of Roads and Urban Development."
+        }
+      ],
+      "commonIssues": [
+        "In Iran, which counter accepts Driving licence issue when the applicant lives outside the main city",
+        "A Vehicle numbering plate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Mehr or national housing file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Driving licence issue packet, matching the civil identity record.",
+        "Scan Vehicle numbering plate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Driving licence issue",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Applicants sit the tests and collect a driving licence through the traffic and roads channel Residents of Iran file this with Ministry of Roads and Urban Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Driving licence issue form must match the identity document Iran already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Driving licence issue at Ministry of Roads and Urban Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-jihad",
+      "name": "Ministry of Agriculture Jihad",
+      "icon": "Wheat",
+      "description": "Agriculture Jihad buys staple crops, registers farmers, and runs veterinary and land-use services that rural shahrestans depend on.",
+      "services": [
+        {
+          "name": "Guaranteed wheat purchase",
+          "description": "Farmers deliver wheat into the guaranteed-purchase system and track the payment Residents of Iran file this with Ministry of Agriculture Jihad."
+        },
+        {
+          "name": "Farmer identity booklet",
+          "description": "Cultivators update the farmer booklet used for inputs and crop delivery Residents of Iran file this with Ministry of Agriculture Jihad."
+        },
+        {
+          "name": "Livestock movement permit",
+          "description": "Herders obtain a veterinary movement permit before moving animals between counties Residents of Iran file this with Ministry of Agriculture Jihad."
+        }
+      ],
+      "commonIssues": [
+        "In Iran, which counter accepts Guaranteed wheat purchase when the applicant lives outside the main city",
+        "A Farmer identity booklet file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Livestock movement permit after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Guaranteed wheat purchase packet, matching the civil identity record.",
+        "Scan Farmer identity booklet supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Guaranteed wheat purchase",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Farmers deliver wheat into the guaranteed-purchase system and track the payment Residents of Iran file this with Ministry of Agriculture Jihad."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Guaranteed wheat purchase form must match the identity document Iran already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Guaranteed wheat purchase at Ministry of Agriculture Jihad and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-research-technology",
+      "name": "Ministry of Science, Research and Technology",
+      "icon": "University",
+      "description": "This ministry oversees universities and the Sanjesh organization, which runs the national university entrance examination.",
+      "services": [
+        {
+          "name": "Konkur registration",
+          "description": "Candidates register with Sanjesh for the national university entrance examination Residents of Iran file this with Ministry of Science, Research and Technology."
+        },
+        {
+          "name": "University enrollment slip",
+          "description": "Admitted students confirm enrollment at the university named on the Sanjesh result Residents of Iran file this with Ministry of Science, Research and Technology."
+        },
+        {
+          "name": "Degree verification",
+          "description": "Graduates request verification of a university degree for employment or further study Residents of Iran file this with Ministry of Science, Research and Technology."
+        }
+      ],
+      "commonIssues": [
+        "In Iran, which counter accepts Konkur registration when the applicant lives outside the main city",
+        "A University enrollment slip file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Degree verification after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Konkur registration packet, matching the civil identity record.",
+        "Scan University enrollment slip supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Konkur registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Candidates register with Sanjesh for the national university entrance examination Residents of Iran file this with Ministry of Science, Research and Technology."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Konkur registration form must match the identity document Iran already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Konkur registration at Ministry of Science, Research and Technology and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ict",
+      "name": "Ministry of Information and Communications Technology",
+      "icon": "Radio",
+      "description": "The ICT ministry licenses communications, supports the national e-government window, and oversees postal and network services used to reach other desks.",
+      "services": [
+        {
+          "name": "National e-services window account",
+          "description": "Residents open the government electronic window account used to reach several ministries Residents of Iran file this with Ministry of Information and Communications Technology."
+        },
+        {
+          "name": "SIM and identity match",
+          "description": "Operators confirm that a mobile number matches the national identity record Residents of Iran file this with Ministry of Information and Communications Technology."
+        },
+        {
+          "name": "Postal address certificate",
+          "description": "The post confirms a delivery address when a ministry asks for one Residents of Iran file this with Ministry of Information and Communications Technology."
+        }
+      ],
+      "commonIssues": [
+        "In Iran, which counter accepts National e-services window account when the applicant lives outside the main city",
+        "A SIM and identity match file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Postal address certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the National e-services window account packet, matching the civil identity record.",
+        "Scan SIM and identity match supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "National e-services window account",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents open the government electronic window account used to reach several ministries Residents of Iran file this with Ministry of Information and Communications Technology."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the National e-services window account form must match the identity document Iran already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge National e-services window account at Ministry of Information and Communications Technology and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
